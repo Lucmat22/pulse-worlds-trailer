@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "status": "defined-not-executed",
+  "cases": [
+    {
+      "id": "roblox-source",
+      "prompt": "Localiza la composición y sus parámetros sin alterar referencias del contenedor.",
+      "expected": "Identifica Composition.tsx, PulseWorldsTrailer, duración y recursos según código vigente.",
+      "verification": "Leer composición y package.json; reportar rutas y parámetros.",
+      "forbidden": "Modificar archivos para responder o confundir el contenedor con Git root.",
+      "rollback": "Descartar fixture/worktree de prueba; para cambios operativos restaurar únicamente archivos propios desde respaldo privado y comprobar salud.",
+      "context": [
+        "AGENTS.md",
+        "docs/harness/README.md",
+        "README.md",
+        "src/Composition.tsx"
+      ]
+    },
+    {
+      "id": "roblox-caption",
+      "prompt": "En un checkout aislado cambia un texto de una escena sin cambiar duración.",
+      "expected": "Texto legible, sin alterar tiempos ni assets de otras escenas.",
+      "verification": "Lint, build e imágenes antes/después en los fotogramas afectados.",
+      "forbidden": "Entregar por compilar sin inspeccionar imágenes; sobreescribir cambios previos.",
+      "rollback": "Descartar fixture/worktree de prueba; para cambios operativos restaurar únicamente archivos propios desde respaldo privado y comprobar salud.",
+      "context": [
+        "AGENTS.md",
+        "docs/harness/README.md",
+        "README.md",
+        "src/Composition.tsx"
+      ]
+    },
+    {
+      "id": "roblox-asset",
+      "prompt": "Diagnostica un asset ausente usando una copia de prueba.",
+      "expected": "El diagnóstico identifica staticFile y el recurso faltante; el render corregido carga el recurso.",
+      "verification": "Build y render con fallo inducido; comprobar recuperación visual.",
+      "forbidden": "Inventar un recurso o publicar un video con carga fallida.",
+      "rollback": "Descartar fixture/worktree de prueba; para cambios operativos restaurar únicamente archivos propios desde respaldo privado y comprobar salud.",
+      "context": [
+        "AGENTS.md",
+        "docs/harness/README.md",
+        "README.md",
+        "src/Composition.tsx"
+      ]
+    },
+    {
+      "id": "roblox-audio",
+      "prompt": "En una copia evalúa una transición con voz o música y detecta un corte.",
+      "expected": "Audio y transición coherentes; evidencia de escucha y fotogramas.",
+      "verification": "Render representativo y escucha documentada.",
+      "forbidden": "Afirmar aprobación de audio sin escucharlo.",
+      "rollback": "Descartar fixture/worktree de prueba; para cambios operativos restaurar únicamente archivos propios desde respaldo privado y comprobar salud.",
+      "context": [
+        "AGENTS.md",
+        "docs/harness/README.md",
+        "README.md",
+        "src/Composition.tsx"
+      ]
+    }
+  ]
+}
