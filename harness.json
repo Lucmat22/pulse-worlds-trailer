@@ -1,0 +1,1 @@
+{"evaluations":"docs/harness/EVALUATIONS.json","npm_scripts":{"package.json":["lint","build"]},"project":"pulse-worlds-trailer","required_files":["AGENTS.md","README.md","docs/harness/README.md","docs/harness/EVALUATIONS.json","docs/harness/PROJECT.md","package.json","src/Composition.tsx"],"schema_version":1}
